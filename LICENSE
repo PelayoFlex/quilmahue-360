@@ -1,0 +1,7 @@
+Images, panoramas and text in this repository (all files except lib/) are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Copyright (c) 2023-2026 Nicolás Carrasco-Ilabaca and co-authors.
+
+lib/pannellum.js and lib/pannellum.css: Pannellum 2.5.7, MIT License (see lib/PANNELLUM_LICENSE).

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quilmahue mire, Pehuenco (Lonquimay, Chile) – 360° aerial panoramas</title>
+<link rel="stylesheet" href="lib/pannellum.css">
+<style>
+  html,body{margin:0;height:100%;background:#000;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  #panorama{width:100%;height:100%}
+  #info{position:absolute;right:8px;top:8px;max-width:min(560px,calc(100% - 16px));background:rgba(0,0,0,.65);color:#fff;
+        font-size:13px;line-height:1.4;padding:8px 12px;border-radius:4px;z-index:2}
+  #info a{color:#9cf}
+  #info summary{cursor:pointer;font-weight:600}
+  .coring{background:none;width:26px;height:26px}
+  .coring::after{content:"★";font-size:26px;line-height:26px;color:#ffd700;
+        text-shadow:0 0 3px #000,0 0 3px #000}
+</style>
+</head>
+<body>
+<div id="panorama"></div>
+<div id="info">
+  <details>
+    <summary>Quilmahue mire, Pehuenco – about these panoramas</summary>
+    <p>Two spherical panoramas stitched from DJI Mini 2 photographs (19 Dec 2023).
+    <b>P1</b>: ~169 m above take-off, ~355 m SE of the coring site. <b>P2</b>: ~20 m above the mire, ~31 m N of the coring site.
+    ★ = coring site (38.5547°S, 71.0086°W). Use the arrows to move between panoramas; the compass shows north
+    (from the drone heading, uncertainty ≈ ±5°).</p>
+    <p>The sky above ~35° elevation was not photographed and is filled with a uniform tone; upward view is limited accordingly.
+    Panoramas show the site on a single date and are not an interpretation of land-use history.</p>
+    <p>Supplementary material to Carrasco-Ilabaca et al. (Frontiers in Forests and Global Change). Viewer: <a href="https://pannellum.org">Pannellum</a> 2.5.7 (MIT). Images © the authors, licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+  </details>
+</div>
+<script src="lib/pannellum.js"></script>
+<script>
+pannellum.viewer('panorama', {
+  "default": {"firstScene": "p1", "sceneFadeDuration": 800, "autoLoad": true, "compass": true, "showFullscreenCtrl": true},
+  "scenes": {
+    "p1": {
+      "title": "P1 – Quilmahue mire and surrounding slopes (~169 m above take-off)",
+      "type": "multires", "multiRes": {"basePath": "panos/q0178", "path": "/%l/%s%y_%x", "fallbackPath": "/fallback/%s",
+        "extension": "jpg", "tileResolution": 512, "maxLevel": 4, "cubeResolution": 2544},
+      "northOffset": 0, "yaw": 320, "pitch": -15, "hfov": 100, "maxPitch": 36,
+      "hotSpots": [
+        {"yaw": 317.3, "pitch": -24.6, "type": "info", "cssClass": "coring", "text": "Coring site (flooded patch behind the vehicles; 38.5547°S, 71.0086°W), ~355 m from P1"},
+        {"yaw": 320.4, "pitch": -21.5, "type": "scene", "sceneId": "p2", "text": "Go to P2 (~20 m above the mire)", "targetYaw": 195, "targetPitch": -25}
+      ]
+    },
+    "p2": {
+      "title": "P2 – Quilmahue mire near the coring site (~20 m above the mire)",
+      "type": "multires", "multiRes": {"basePath": "panos/q0183", "path": "/%l/%s%y_%x", "fallbackPath": "/fallback/%s",
+        "extension": "jpg", "tileResolution": 512, "maxLevel": 4, "cubeResolution": 2544},
+      "northOffset": 0, "yaw": 195, "pitch": -25, "hfov": 100, "maxPitch": 36,
+      "hotSpots": [
+        {"yaw": 182.3, "pitch": -32.5, "type": "info", "cssClass": "coring", "text": "Coring site (38.5547°S, 71.0086°W), ~31 m from P2"},
+        {"yaw": 145.8, "pitch": 21.5, "type": "scene", "sceneId": "p1", "text": "Go to P1 (~169 m above take-off)", "targetYaw": 320, "targetPitch": -15}
+      ]
+    }
+  }
+});
+</script>
+</body>
+</html>

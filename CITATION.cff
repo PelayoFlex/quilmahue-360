@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these panoramas, please cite them as below."
+title: "quilmahue-360: 360° aerial panoramas of the Quilmahue mire (Pehuenco, Lonquimay, Chile)"
+version: 1.0.0
+date-released: 2026-12-14
+license: CC-BY-4.0
+authors:
+  - family-names: Carrasco-Ilabaca
+    given-names: Nicolás
+    # orcid: https://orcid.org/XXXX-XXXX-XXXX-XXXX
+  # TODO: co-authors
+repository-code: "https://github.com/PelayoFlex/quilmahue-360"
+url: "https://PelayoFlex.github.io/quilmahue-360/"
+keywords: [Araucaria araucana, mire, drone, panorama, Pehuenco, Lonquimay, Chile]
+# doi: 10.5281/zenodo.XXXXXXX   (add after Zenodo release)

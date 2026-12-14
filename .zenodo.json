@@ -1,0 +1,12 @@
+{
+  "title": "quilmahue-360: 360° aerial panoramas of the Quilmahue mire (Pehuenco, Lonquimay, Chile)",
+  "upload_type": "image",
+  "image_type": "photo",
+  "description": "Two spherical panoramas stitched from DJI Mini 2 photographs (19 December 2023) of the Quilmahue mire and its surroundings, with an interactive Pannellum viewer. Supplementary material to Carrasco-Ilabaca et al. (Frontiers in Forests and Global Change).",
+  "creators": [
+    {"name": "Carrasco-Ilabaca, Nicolás"}
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["Araucaria araucana", "mire", "drone", "360 panorama", "Pehuenco", "Lonquimay", "Chile"],
+  "related_identifiers": []
+}
