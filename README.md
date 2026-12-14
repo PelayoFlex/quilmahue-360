@@ -5,6 +5,8 @@ Supplementary material to Carrasco-Ilabaca et al., *Frontiers in Forests and Glo
 
 **Viewer:** https://PelayoFlex.github.io/quilmahue-360/
 
+**DOI:** [10.5281/zenodo.25216676](https://doi.org/10.5281/zenodo.25216676)
+
 ## Content
 | Scene | Source photos | Position (WGS84) | Height | Distance to coring site |
 |---|---|---|---|---|
